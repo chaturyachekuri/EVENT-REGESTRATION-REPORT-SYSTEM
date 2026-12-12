@@ -1,0 +1,12 @@
+26TEU06R018,Tech Fest,Coding Contest,Chaturya,100
+26TEU06R005,Tech Fest,Coding Contest,Lasya,100
+26TEU06R010,Tech Fest,Robotics,Sindhuja,150
+26TEU06R021,Cultural Fest,Dance,Bhoomika,200
+26TEU06R041,Cultural Fest,Singing,Rishitha,150
+26TEU06R056,Tech Fest,Quiz,Dhanushka,50
+26TEU06R019,Cultural Fest,Dance,Vennela,200
+26TEU06R001,Tech Fest,Coding Contest,Somitha,100
+26TEU06R08,Sports Fest,Cricket,Jahanavi,100
+26TEU06R70,Sports Fest,Football,Neha ,100
+26TEU06R67,Cultural Fest,Fashion Show,Tanushiya,250
+26TEU06R100,Tech Fest,Quiz,Pavani,50
